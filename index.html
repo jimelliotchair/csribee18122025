@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <title>csri_trial_18122025</title>
+
+        <link rel="icon" type="image/png" href="/static/logo-32.png"/>
+
+        <!-- Social Sharing Metadata -->
+        <meta property="og:title" content=""csri_trial_18122025"">
+        <meta property="og:description" content=""cog heal"">
+        <meta property="og:url" content="https://example.com">
+        <meta property="og:type" content="website">
+        <meta property="og:image" content="/static/social.png">
+
+        <!-- Python Implementation -->
+
+        <!--@@ head-python:start @@-->
+        <!--------------------------------------------------
+         * briefcase
+         -------------------------------------------------->
+        <script type="module">
+            // Hide the splash screen when the page is ready.
+            import { hooks } from "https://pyscript.net/releases/2024.11.1/core.js";
+            hooks.main.onReady.add(() => {
+                document.getElementById("briefcase-splash").classList.add("hidden");
+            });
+        </script>
+
+        <link rel="stylesheet" href="https://pyscript.net/releases/2024.11.1/core.css">
+        <script type="module" src="https://pyscript.net/releases/2024.11.1/core.js"></script>
+        <!--@@ head-python:end @@-->
+
+        <!-- Toolkit Head Insert (any valid <head> content)-->
+
+        <!--@@ head:start @@-->
+        <!--------------------------------------------------
+         * toga_web 0.5.3 (deploy insert: index.html~head from toga_web/deploy/inserts/index.html~head)
+         -------------------------------------------------->
+        <!-- Shoelace -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.3.0/dist/themes/light.css" />
+        <script type="module" src="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.3.0/dist/shoelace.js"></script>
+        <!--@@ head:end @@-->
+
+        <link rel="stylesheet" href="/static/css/style.css">
+    </head>
+    <body id="app-placeholder">
+        <div id="briefcase-splash">
+            <img src="static/logo-32.png" alt="Splash screen logo">
+            <p>Loading...</p>
+        </div>
+
+        <!--@@ body-start:start @@-->
+        <!--@@ body-start:end @@-->
+
+        <!--@@ body-python:start @@-->
+        <!--------------------------------------------------
+         * briefcase
+         -------------------------------------------------->
+        <script type="py" async="false" config="pyscript.toml">
+            import runpy
+            result = runpy.run_module(
+                "hihello", run_name="__main__", alter_sys=True
+            )
+        </script>
+        <!--@@ body-python:end @@-->
+
+        <!-- Toolkit Body Insert (any valid <script> tags)-->
+
+        <!--@@ body-end:start @@-->
+        <!--@@ body-end:end @@-->
+
+    </body>
+</html>
